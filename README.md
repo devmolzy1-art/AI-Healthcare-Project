@@ -6,7 +6,7 @@ This project is focused on solving a real problem seen in rural areas — people
 This assistant is not meant to replace doctors. It is designed to support people until they reach proper medical care.
 
 ## Problem
-In many villages and low-income communities:
+In many villages and low-income communities:V
 
 - Hospitals are far away
 - Doctors are limited
